@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/reveal.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+
+    <title>Programas</title>
+</head>
+
+<body class="sobre">
+    <div class="fundo-sobre">
+        <div class="menu-wrapper">
+            <div class="menu">
+                <div class="menu-p">
+                    <a href="sobre.html">Sobre</a>
+                    <a class="borda-p" href="programas.html">Programas</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+                <div class="titulo">
+                    <h1>Robotics Education</h1>
+                </div>
+                <div class="social">
+                    <a href="login.html">Entrar</a>
+                    <a href="http://facebook.com/squarespace"><img style="width: 30px;" src="img/fpreto.png" alt=""></a>
+                    <a href="https://www.instagram.com/kauan5747?igsh=MWtxZmRpeWFmbTJ2aA%3D%3D&utm_source=qr"><img
+                            style="width: 30px;" src="img/instap.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <main class="main-programas">
+        <div class=" h1-dos-programas">
+            <h1 class="reveal ">Nossos programas</h1>
+        </div>
+        <div class="paragrafo-programas">
+            <p class="reveal ">Planos de aula semanais pensados para despertar a criatividade, desenvolver o
+                raciocínio lógico e
+                tornar o aprendizado mais prático e envolvente.</p>
+        </div>
+    </main>
+    <section class="imgs-link">
+        <div class=" imagem-link-primeira">
+            <a href="login.html">
+                <img src="img/gustavo.jpg" alt=""></a>
+            <p class="texto-img">Little Kids</p>
+        </div>
+        <div class="imagem-link-segunda">
+            <a href="login.html">
+                <img src="img/roxo.png" alt="">
+                <p class="texto-big">Big Kids</p>
+            </a>
+        </div>
+    </section>
+    <h2 class="parte-do-time">Venha fazer parte do nosso time transforme ideias em tecnologia. </h2>
+    <div class="roboc-ofertas">
+        <p class="paragrafo-oferta">OFERTA ESPECIAL</p>
+    </div>
+    <section class="planos-robo">
+        <!-- html do modal comece -->
+        <div class="modal-overlay" id="modalCadastro">
+            <div class="modal-cadastro">
+                <button class="fechar-modal">×</button>
+
+                <h2 id="modalTitulo"></h2>
+                <p id="planoSelecionado"></p>
+
+                <form id="formCadastro">
+                    <input type="hidden" id="planoValor">
+
+                    <label>Nome completo</label>
+                    <input type="text" placeholder="Digite seu nome completo" required>
+
+                    <label>E-mail</label>
+                    <input type="email" placeholder="Digite seu email" required>
+
+                    <label>Senha</label>
+                    <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+                    <label>Confirmar senha</label>
+                    <input type="password" id="confirmarSenha" placeholder="Comfirme sua senha" required>
+
+                    <span class="mensagem-erro" id="msgErro"></span>
+
+                    <button type="submit" class="btn-cadastrar">
+                        Criar conta
+                    </button>
+                </form>
+            </div>
+        </div>
+
+
+        <!-- fim do modal -->
+
+
+        <div class="  card reveal from-left criancas-pequenas planos">
+            <h2>Clube das Crianças Pequenas</h2>
+            <p><span class="reveal yellow-destaque">De 5 a 9 anos</span></p>
+
+            <p>Nosso programa para crianças pequenas está repleto de atividades práticas e
+                sugestões educativas
+                que podem ser realizadas em conjunto.</p>
+            <div class="  card reveal from-left vinte-mes">
+                <button type="button" class="btn-plano" data-plano="20"
+                    data-titulo="junte-se ao club criancas pequenas ">
+                    R$ 20/mês
+                </button>
+            </div>
+
+        </div>
+        <div class="  card reveal from-left criancas-grande planos">
+            <h2 class="reveal">Clube das Crianças grandes</h2>
+            <p> <span class=" reveal yellow-destaque2">De 10 a 15 anos </span></p>
+            <p>Nosso programa para crianças maiores incorpora oportunidades de aprendizado mais
+                avançadas sem
+                sacrificar a diversão.</p>
+            <div class="  card reveal from-left quatro-mes">
+                <button type="button" class="btn-plano" data-plano="40" data-titulo="Junte-se ao club criancas grandes">
+                    R$ 40/mes
+                </button>
+            </div>
+        </div>
+        <div class="  card reveal from-left plano-familia planos ">
+            <h2 class="reveal ">Clube da Família</h2>
+            <p><span class=" reveal yellow-destaque3">Idades de 5 a 15 anos</span></p>
+            <p>Se você tem filhos que se enquadram em ambas as faixas etárias, esta oferta
+                especial combinada
+                lhe dará acesso aos dois currículos com 25% de desconto.</p>
+            <div class="card reveal from-left quatro-cinto-mes">
+                <button type="button" class="btn-plano" data-plano="55" data-titulo="Plano familia">
+                    R$ 55/mês
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="s-hoje">
+        <div class=" reveal comece-hoje">
+            <h2>Comece a aventura hoje<br>mesmo.</br></h2>
+        </div>
+        <div class=" reveal agora-btn">
+            <a href="plano.html">Comece agora</a>
+
+        </div>
+    </section>
+    <!-- parte do footer programas nos  -->
+
+    <footer class=" final">
+        <div class="reveal academy">
+            <h2>Robotics Education</h2>
+            <p>123 Rua Exemplo<br>Sao Paulo, SP 12345-000</p>
+            <p>site feito para estudo</a>
+            </p>
+        </div>
+        <div class=" reveal informacoes">
+            <h2>informacoes</h2>
+            <a
+                href="https://wa.me/5511971302891?text=ola%2C%20vim%20atraves%20do%20seu%20projeto%20Robotics%20Education.">Contato</a><br>
+            <a href="sobre.html">Sobre</a><br>
+            <a href="https://www.instagram.com/kauan5747?igsh=MWtxZmRpeWFmbTJ2aA%3D%3D&utm_source=qr">Instagram</a><br>
+        </div>
+        <div class=" reveal programas">
+            <h2>programas</h2>
+            <a href="plano.html">Little Kids</a>(de 5a9 anos)<br>
+            <a href="plano.html">Big Kids</a>(de 10a15 anos)<br>
+            <p>Todas as atividades exigem a supervisao de um adulto</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/reveal.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/modal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/reveal.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+    <!-- <link rel="stylesheet" href="css/modal.css"> -->
+</head>
+<!-- modal  -->
+
+<!-- fim modal -->
+
+<body class="body-login">
+    <div class=" card reveal from-left container-form">
+        <form action="#">
+            <h1 class="reveal ">Robotics Education</h1>
+            <div class=" reveal input-login">
+                <input placeholder="Email" type="email" required>
+                <img width="25" height="25" src="https://img.icons8.com/ios-glyphs/30/user--v1.png" alt="user--v1" />
+            </div>
+
+            <div class=" reveal input-login">
+                <input placeholder="Senha" type="password" required>
+                <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/lock.png" alt="lock" />
+                <a class="reveal" href="#">Esqueci minha senha</a>
+            </div>
+
+            <button type="submit" class="subimit-button">Enviar</button>
+
+            <div class=" reveal register-link">
+                <p>Nao estar cadastrado? <a href="#">Cadastrar</a></p>
+            </div>
+            <div class=" reveal login-social">
+                <button class=" reveal texto-social" id="googleLogin" type="button"><img class="img-login-social"
+                        width="25" height="25" src="https://img.icons8.com/color/48/google-logo.png"
+                        alt="google-logo" /><span class=" reveal texto-social">
+                        conta google</span>
+                </button>
+            </div>
+
+
+        </form>
+
+    </div>
+    <script src="js/reveal.js"></script>
+    <script type="modulo" src="js/firebase-config.js"></script>
+    <script type="module" src="js/auth.js"></script>
+
+    <!-- <script src="js/modal.js"></script> -->
+</body>
+
+</html>

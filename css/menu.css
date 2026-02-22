@@ -1,0 +1,197 @@
+/* meu scroll preto */
+/* .menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100%;
+    transition: color 0.3s ease;
+
+} */
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+
+    transition: background 0.3s ease;
+}
+
+
+/* Letras pretas inicialmente na Home */
+.menu a {
+    color: #fff !important;
+    text-decoration: none;
+}
+
+
+
+.menu-wrapper {
+    height: 100px;
+}
+
+
+/*   menu pagina principal  */
+.menu-p {
+    /* border: 1px solid red; color: #fff; */
+    flex: 20%;
+    text-align: center;
+    text-decoration: none;
+    gap: 30px;
+    word-spacing: 15px;
+    position: relative;
+    transition: all 0.3s ease;
+
+}
+
+
+.menu-p a {
+    text-decoration: none;
+    font-size: 18px;
+    /* color: #fff; */
+
+}
+
+.titulo {
+    flex: 60%;
+    /* border: 1px solid blue; */
+    text-align: center;
+    color: #fff !important;
+    /*controla a cor do h1*/
+    font-size: 12px;
+    font-weight: bold;
+    font-family: "Delius", cursive;
+}
+
+/*  parte do menu da social da pagina principal  */
+.social {
+    flex: 20%;
+    display: flex;
+    gap: 35px;
+    /* border: 1px solid green; */
+    text-align: center;
+    word-spacing: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.social a {
+    color: #fff;
+    /* cor dos links menu */
+    text-decoration: none;
+}
+
+/* parte menu branco  */
+
+.sobre .menu .titulo,
+.sobre .menu h1,
+.sobre .menu a,
+.sobre .menu i,
+.sobre .menu img {
+    color: #000000 !important;
+    filter: none;
+}
+
+.sobre .menu.fixo {
+    background-color: #ffffff !important;
+}
+
+.sobre .menu.fixo .titulo,
+.sobre .menu.fixo h1,
+.sobre .menu.fixo a,
+.sobre .menu.fixo i,
+.sobre .menu.fixo img {
+    color: #000 !important;
+}
+
+.sobre .menu.fixo {
+    background-color: #ffffff !important;
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+}
+
+
+.menu.fixo a {
+    color: #ffffff !important;
+}
+
+.menu.fixo h1 {
+    color: #ffffff !important;
+}
+
+.borda-h {
+    border-bottom: 4px solid rgb(201, 76, 60);
+}
+
+.sobre-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    font-family: "Delius", cursive;
+}
+
+.menu-p {
+    flex: 20%;
+    text-align: center;
+    text-decoration: none;
+    gap: 30px;
+    word-spacing: 15px;
+
+    position: relative;
+    /* transition: all 0.3s ease; */
+    transition: color 0.3s ease;
+}
+
+.menu-p a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.menu-wrapper {
+    height: 100px;
+}
+
+/* .menu.fixo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background: #000;
+} */
+.menu.fixo {
+    background: #000;
+}
+
+
+.titulo {
+    flex: 60%;
+
+    text-align: center;
+    color: #000;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: "Delius", cursive;
+}
+
+.social {
+    flex: 20%;
+    text-align: center;
+    word-spacing: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.social a {
+    color: #000;
+    text-decoration: none;
+}

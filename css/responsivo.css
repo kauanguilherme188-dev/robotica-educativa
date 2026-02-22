@@ -1,0 +1,1440 @@
+/* ===============================
+   RESPONSIVIDADE
+   =============================== */
+
+/* CONFIG GLOBAL */
+html,
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* TELAS MAIORES */
+@media (max-width: 1280px) {
+    .btn {
+        transform: translateY(-40px);
+        /* padding-bottom: 50px; */
+    }
+
+    .semanais img,
+    .material img,
+    .faixas img {
+        display: block;
+        margin: 0;
+
+    }
+
+    .img img {
+        width: 70%;
+        height: auto;
+        margin-left: 150px;
+    }
+
+    .confianca {
+        margin-right: -10px;
+        width: auto;
+        height: 500px;
+        z-index: 1;
+        position: relative;
+    }
+
+    .img-3 img {
+        height: 700px;
+    }
+
+    /* pagina progrmas */
+
+    .main-programas h1 {
+        font-size: 70px;
+    }
+
+    .paragrafo-programas p {
+        font-size: 20px;
+    }
+
+    .imgs-link {
+        height: 700px;
+        justify-content: space-between;
+    }
+
+    .imagem-link-primeira,
+    .imagem-link-segunda {
+        flex: 30%;
+        height: 700px;
+    }
+
+    .imagem-link-primeira p,
+    .imagem-link-segunda p {
+        font-size: 70px;
+    }
+
+    .planos-robo {
+        flex-direction: row;
+        height: 400px;
+        justify-content: space-between;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        flex: 30%;
+    }
+
+    .twente-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 40%;
+        height: 50px;
+    }
+
+    .parte-do-time {
+        font-size: 25px;
+    }
+
+    .roboc-ofertas {
+        font-size: 20px;
+    }
+
+    .s-hoje {
+        height: 800px;
+    }
+
+    .comece-hoje {
+        font-size: 60px;
+        top: 200px;
+    }
+
+    .agora-btn a {
+        width: 400px;
+        height: 100px;
+        font-size: 20px;
+    }
+
+
+    /* PARTE BLOG RESPONSIVO */
+    .m-bemvindo {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+    }
+
+    .seja-bem-vindo {
+        left: 0;
+        margin-top: 30px;
+    }
+
+    .spacial img {
+        position: static;
+        width: 120px;
+        margin: 20px auto;
+        left: 0;
+        top: 0;
+    }
+
+    .criatividade {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .img-pri-criatividade img {
+        width: 80%;
+        height: auto;
+        margin: auto;
+    }
+
+    .paragrafo-criativo p {
+        margin: 20px;
+        text-align: center;
+    }
+
+    .imaginacao-exe {
+        margin-top: 50px;
+    }
+
+    .section-laranja-img {
+        flex-direction: column;
+        align-items: center;
+        margin: 10px;
+    }
+
+    .laranjas,
+    .tres-criancas {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .laranjas img {
+        width: 60%;
+        height: auto;
+        margin: 30px auto 0 auto;
+    }
+
+    .tres-criancas img {
+        width: 60%;
+        height: auto;
+        margin: 30px auto;
+    }
+
+    .paragrafo-blog {
+        width: 85%;
+    }
+
+    .paragrafo-blog p {
+        text-align: center;
+    }
+
+    .article-img {
+        flex-direction: column;
+        height: auto;
+        margin: 20px;
+    }
+
+    .patio-img,
+    .sala-img {
+        flex: 100%;
+    }
+
+    .patio-img img,
+    .sala-img img {
+        width: 70%;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    .ferramentas-sect {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sala-pc-robo,
+    .sen-tel-impr,
+    .tela-painel {
+        flex: 100%;
+        width: 80%;
+        margin: 30px auto;
+    }
+
+
+
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+    .container {
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+
+    .semanais,
+    .material,
+    .faixas {
+        flex: 100%;
+        max-width: 500px;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .parte2,
+    .parte3 {
+        flex-direction: column;
+        padding-bottom: 0;
+
+    }
+
+    .atividades,
+    .confianca {
+        width: 100%;
+        max-width: 600px;
+        margin-bottom: 0;
+        transform: none;
+        position: static;
+    }
+
+
+}
+
+/* pagina sobre  */
+
+/* pagina programas */
+.main-programas h1 {
+    font-size: 48px;
+    text-align: center;
+    margin: 30px 10px;
+}
+
+.paragrafo-programas p {
+    font-size: 18px;
+    margin: 0 20px 20px 20px;
+    text-align: center;
+}
+
+/* IMAGENS LINK */
+.imgs-link {
+    flex-direction: row;
+    justify-content: space-around;
+    height: auto;
+    /* auto para não espremer */
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.imagem-link-primeira,
+.imagem-link-segunda {
+    flex: 48%;
+    /* duas imagens lado a lado */
+    height: auto;
+    position: relative;
+}
+
+.imagem-link-primeira img,
+.imagem-link-segunda img {
+    width: 100%;
+    height: auto;
+    /* altura automática */
+    object-fit: cover;
+}
+
+.imagem-link-primeira p,
+.imagem-link-segunda p {
+    font-size: 28px;
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: auto;
+}
+
+/* PLANOS */
+.planos-robo {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    height: auto;
+    gap: 20px;
+    margin: 20px 10px;
+}
+
+.criancas-pequenas,
+.criancas-grande,
+.plano-familia {
+    flex: 0 0 30%;
+    /* cada card ocupa 30% da largura */
+    height: auto;
+    margin: 0;
+}
+
+.criancas-pequenas h2,
+.criancas-grande h2,
+.plano-familia h2 {
+    font-size: 26px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* BOTÕES CENTRALIZADOS */
+.twente-mes,
+.quatro-mes,
+.quatro-cinto-mes {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+    position: static;
+    /* remove top absoluto */
+}
+
+.vinte-mes button {
+    width: 60%;
+    max-width: 220px;
+    height: 45px;
+    font-size: 16px;
+    margin-bottom: 70px;
+}
+
+.quatro-mes button {
+    width: 60%;
+    max-width: 220px;
+    height: 45px;
+    font-size: 16px;
+    margin-top: 90px;
+}
+
+.quatro-cinto-mes button {
+    width: 60%;
+    max-width: 220px;
+    height: 45px;
+    font-size: 16px;
+    margin-top: 90px;
+}
+
+/* PARTE DO TIME */
+.parte-do-time {
+    font-size: 22px;
+    text-align: center;
+    margin: 20px 10px;
+}
+
+/* OFERTAS */
+.roboc-ofertas {
+    font-size: 20px;
+    height: auto;
+    padding: 15px 0;
+    text-align: center;
+}
+
+/* COMECE HOJE */
+.s-hoje {
+    height: auto;
+    padding: 80px 20px 40px 20px;
+}
+
+.comece-hoje {
+    font-size: 42px;
+    top: 0;
+    text-align: center;
+}
+
+.agora-btn {
+    margin-top: 20px;
+    top: 0;
+}
+
+.agora-btn a {
+    width: 250px;
+    height: 70px;
+    font-size: 16px;
+    position: relative;
+    top: 450px;
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+    .menu {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        height: auto;
+        padding: 10px 15px;
+    }
+
+    /* borda amarela em baixo menu */
+    .borda-h,
+    .borda-p {
+        width: 80px;
+    }
+
+    /* fim */
+
+    .menu-p {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        flex: 1;
+        text-align: left;
+    }
+
+    .titulo {
+        flex: 1;
+        text-align: center;
+    }
+
+    .titulo h1 {
+        font-size: 16px;
+    }
+
+    .social {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 6px;
+        flex: 1;
+    }
+
+    .social img {
+        width: 20px;
+    }
+
+    .conteudo {
+        margin-top: 120px;
+        text-align: center;
+    }
+
+    .ctd {
+        font-size: 28px;
+    }
+
+    .valor {
+        margin: 40px 0;
+        bottom: 0;
+    }
+
+
+
+    .container {
+        flex-direction: column;
+        margin: 40px 20px;
+    }
+
+    .parte2,
+    .parte3,
+    .parte4 {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .atividades,
+    .confianca {
+        width: 100%;
+        height: auto;
+        margin: 20px 0;
+    }
+
+    .desemvolvimento {
+        font-size: 26px;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .btn-3 a {
+        width: 90%;
+        max-width: 260px;
+        height: 60px;
+        margin: 20px auto;
+    }
+
+    .semanais,
+    .material,
+    .faixas {
+        display: block;
+        margin-left: 100px;
+
+    }
+
+    .parte2,
+    .parte3,
+    .atividades,
+    .confianca {
+        margin: 0;
+        padding: 10px;
+    }
+
+    /* pagina sobre */
+
+    .sec-sobre {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .meu-p-section {
+        flex-direction: column;
+        align-items: center;
+        font-size: 24px;
+        padding: 20px;
+    }
+
+    .meu-p-section img {
+        width: 180px;
+        padding: 0;
+        margin: 20px 0;
+    }
+
+    .meu-p-section h2 {
+        margin: 20px 0;
+    }
+
+    .sec-img {
+        display: flex;
+        justify-content: center;
+    }
+
+    .sec-img img {
+        width: 70%;
+        margin: 20px 0;
+    }
+
+
+    .ed-criativa {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .ed-imagem {
+        width: 100%;
+    }
+
+    .ed-imagem img {
+        width: 80%;
+        height: auto;
+        position: static;
+        margin: 0 auto 30px auto;
+        display: block;
+    }
+
+    .ed-paragrafo {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    .ed-paragrafo h2 {
+        font-size: 32px;
+        width: 100%;
+        height: auto;
+    }
+
+    .ed-paragrafo p {
+        position: static;
+        margin-top: 10px;
+    }
+
+    .aventura-hdois {
+        font-size: 36px;
+        top: 120px;
+        padding: 0 20px;
+    }
+
+    .aventura-btn {
+        top: 250px;
+    }
+
+    /* pagina pogramas */
+    .main-programas h1 {
+        font-size: 36px;
+        text-align: center;
+        margin: 20px 10px;
+    }
+
+    .paragrafo-programas p {
+        font-size: 16px;
+        margin: 0 15px 20px 15px;
+    }
+
+    /* IMAGENS LINK */
+    .imgs-link {
+        flex-direction: column;
+        height: auto;
+        margin: 0;
+    }
+
+    .imagem-link-primeira,
+    .imagem-link-segunda {
+        flex: 100%;
+        height: 250px;
+        margin: 10px 0;
+        position: relative;
+    }
+
+    .imagem-link-primeira img,
+    .imagem-link-segunda img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .imagem-link-primeira p,
+    .imagem-link-segunda p {
+        font-size: 24px;
+        position: absolute;
+        bottom: 15px;
+        left: 15px;
+    }
+
+    /* PLANOS */
+    .planos-robo {
+        flex-direction: column;
+        height: auto;
+        margin: 0 10px;
+        gap: 20px;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        flex: 100%;
+        margin: 0 auto;
+        height: auto;
+        box-shadow: 8px 8px 20px rgba(100, 100, 100, 0.3);
+    }
+
+    .criancas-pequenas h2,
+    .criancas-grande h2,
+    .plano-familia h2 {
+        font-size: 24px;
+        margin-top: 20px;
+    }
+
+    .criancas-pequenas p,
+    .criancas-grande p,
+    .plano-familia p {
+        font-size: 16px;
+        margin: 10px 15px;
+    }
+
+    /* BOTOES DOS PLANOS - CENTRALIZADOS */
+
+    .paragrafo-oferta {
+        margin-bottom: 40px;
+    }
+
+    .twente-mes .planos,
+    .quatro-mes .planos,
+    .quatro-cinto-mes .planos {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+        position: static;
+        /* remove top absoluto */
+    }
+
+    .vinte-mes button {
+        width: 70%;
+        max-width: 250px;
+        height: 45px;
+        font-size: 16px;
+        margin-bottom: 70px;
+    }
+
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 70%;
+        max-width: 250px;
+        height: 45px;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    /* PARTE DO TIME */
+    .parte-do-time {
+        font-size: 20px;
+        margin: 20px 10px;
+        text-align: center;
+    }
+
+    .roboc-ofertas {
+        font-size: 18px;
+        height: auto;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    /* COMECE HOJE */
+    .s-hoje {
+        height: auto;
+        padding: 100px 10px 50px 10px;
+    }
+
+    .comece-hoje {
+        font-size: 32px;
+        top: 0;
+    }
+
+    .agora-btn {
+        top: 0;
+        margin-top: 20px;
+    }
+
+    .agora-btn a {
+        width: 80%;
+        max-width: 220px;
+        height: 50px;
+        font-size: 16px;
+    }
+
+
+
+    /* parte blog */
+
+    .blog .menu {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        height: auto;
+        padding: 10px 15px;
+    }
+
+    /* borda amarela em baixo menu */
+    .blog .borda-h {
+        width: 50px;
+    }
+
+    /* fim */
+
+    .blog .menu-p {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        flex: 1;
+        text-align: left;
+    }
+
+
+    .blog .titulo {
+        flex: 1;
+        text-align: center;
+    }
+
+    .blog .titulo h1 {
+        font-size: 16px;
+    }
+
+    .blog .social {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 6px;
+        flex: 1;
+    }
+
+    .blog social img {
+        width: 20px;
+    }
+
+    /* PARTE BLOG RESPONSIVO */
+    .seja-bem-vindo h2 {
+        font-size: 32px;
+    }
+
+    .seja-bem-vindo p {
+        font-size: 20px;
+    }
+
+    .spacial img {
+        width: 100px;
+    }
+
+    .paragrafo-criativo p {
+        font-size: 16px;
+        margin: 15px;
+    }
+
+    .imaginacao-exe {
+        font-size: 24px;
+        margin-top: 40px;
+        height: auto;
+    }
+
+    .laranjas img,
+    .tres-criancas img {
+        width: 90%;
+    }
+
+    .paragrafo-blog {
+        width: 90%;
+    }
+
+    .paragrafo-blog p {
+        font-size: 16px;
+        margin: 15px 5px;
+    }
+
+    .patio-img img,
+    .sala-img img {
+        width: 90%;
+    }
+
+    .sala-pc-robo,
+    .sen-tel-impr,
+    .tela-painel {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .ferramentas-sect h2 {
+        font-size: 20px;
+    }
+
+    .ferramentas-sect p {
+        font-size: 15px;
+    }
+
+
+
+}
+
+
+/* CELULAR PEQUENO */
+@media (max-width: 480px) {
+
+    .ctd {
+        font-size: 22px;
+    }
+
+    .titulo h1 {
+        font-size: 20px;
+    }
+
+    .semanais,
+    .material,
+    .faixas {
+        display: block;
+        margin: 0;
+
+    }
+
+    .parte2 {
+        height: auto;
+        min-height: auto;
+        /* padding: 20px 15px; */
+        padding-left: 0;
+        padding-right: o;
+    }
+
+    .confianca {
+        height: auto;
+        transform: none;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .parte2 img {
+        width: 100%;
+        height: auto;
+        display: flex;
+        padding: 0;
+        margin: 0;
+
+
+
+    }
+
+    /* pagina sobre */
+
+    .meu-p-section {
+        font-size: 20px;
+    }
+
+    .ed-paragrafo h2 {
+        font-size: 26px;
+    }
+
+    .aventura-hdois {
+        font-size: 28px;
+        top: 100px;
+    }
+
+    .aventura-btn {
+        top: 200px;
+    }
+
+
+
+    /* pagina porogramas  */
+    .main-programas h1 {
+        font-size: 36px;
+    }
+
+    .paragrafo-programas p {
+        font-size: 16px;
+    }
+
+    .imgs-link {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .imagem-link-primeira,
+    .imagem-link-segunda {
+        flex: 100%;
+        height: 250px;
+        margin: 10px 0;
+    }
+
+    .imagem-link-primeira p,
+    .imagem-link-segunda p {
+        font-size: 24px;
+        bottom: 15px;
+        left: 15px;
+    }
+
+    .planos-robo {
+        flex-direction: column;
+        height: auto;
+        margin: 0 10px;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        flex: 100%;
+        margin: 10px 0;
+    }
+
+    .twente-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 70%;
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .parte-do-time {
+        font-size: 20px;
+        margin: 20px;
+    }
+
+    .roboc-ofertas {
+        font-size: 18px;
+        height: 90px;
+    }
+
+    .s-hoje {
+        height: 450px;
+    }
+
+    .comece-hoje {
+        font-size: 36px;
+        top: 120px;
+    }
+
+    .agora-btn {
+        /* top: 220px; */
+    }
+
+    .agora-btn a {
+        width: 250px;
+        height: 60px;
+        font-size: 16px;
+    }
+
+
+    /* pagina programas  */
+    .main-programas h1 {
+        font-size: 28px;
+        margin: 15px;
+        text-align: center;
+    }
+
+    .paragrafo-programas p {
+        font-size: 14px;
+        margin: 0 15px;
+    }
+
+    .imgs-link {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .imagem-link-primeira,
+    .imagem-link-segunda {
+        flex: 100%;
+        height: 200px;
+        margin: 10px 0;
+    }
+
+    .imagem-link-primeira p,
+    .imagem-link-segunda p {
+        font-size: 20px;
+        bottom: 10px;
+        left: 10px;
+        right: auto;
+    }
+
+    .planos-robo {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        flex: 100%;
+        margin: 10px 0;
+    }
+
+    .criancas-pequenas button,
+    .criancas-grande button,
+    .plano-familia button {
+        flex: 100%;
+        position: relative;
+        bottom: 30px;
+    }
+
+    .twente-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 80%;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .parte-do-time {
+        font-size: 18px;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .roboc-ofertas {
+        height: 80px;
+        font-size: 16px;
+    }
+
+    .s-hoje {
+        height: 400px;
+    }
+
+    .comece-hoje {
+        font-size: 28px;
+        top: 80px;
+    }
+
+    .agora-btn a {
+        width: 90%;
+        max-width: 200px;
+        height: 50px;
+        font-size: 14px;
+    }
+
+    /* PARTE BLOG RESPONSIVO */
+
+    .seja-bem-vindo h2 {
+        font-size: 26px;
+    }
+
+    .seja-bem-vindo p {
+        font-size: 18px;
+    }
+
+    .spacial img {
+        width: 90px;
+        margin: 15px auto;
+    }
+
+    .img-pri-criatividade img {
+        width: 100%;
+        height: auto;
+    }
+
+    .paragrafo-criativo p {
+        font-size: 14px;
+        margin: 10px;
+    }
+
+    .imaginacao-exe h2 {
+        font-size: 20px;
+        margin-top: 30px;
+    }
+
+    .laranjas img,
+    .tres-criancas img {
+        width: 100%;
+        height: auto;
+        margin: 15px auto;
+    }
+
+    .paragrafo-blog {
+        width: 95%;
+    }
+
+    .paragrafo-blog p {
+        font-size: 14px;
+        margin: 10px 5px;
+    }
+
+    .patio-img,
+    .sala-img {
+        margin: 10px;
+    }
+
+    .patio-img img,
+    .sala-img img {
+        width: 100%;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    .sala-pc-robo,
+    .sen-tel-impr,
+    .tela-painel {
+        width: 100%;
+        margin: 15px auto;
+    }
+
+    .ferramentas-sect h2 {
+        font-size: 18px;
+        margin: 15px 5px;
+    }
+
+    .ferramentas-sect p {
+        font-size: 14px;
+        margin: 10px 5px;
+    }
+}
+
+
+/* pagina plano responsivo  */
+/* ===============================
+   RESPONSIVIDADE - PAGINA PLANOS
+   =============================== */
+
+/* DESKTOP GRANDE */
+@media (max-width: 1280px) {
+
+    .planos-robo {
+        flex-direction: row;
+        justify-content: space-between;
+        height: auto;
+        gap: 20px;
+        margin: 40px;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        flex: 30%;
+        height: auto;
+    }
+
+    .criancas-pequenas h2,
+    .criancas-grande h2,
+    .plano-familia h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .twente-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 60%;
+        height: 50px;
+        font-size: 16px;
+    }
+}
+
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+    .planos-robo {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        margin: 40px 20px;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        flex: 45%;
+        height: auto;
+    }
+
+    .criancas-pequenas h2,
+    .criancas-grande h2,
+    .plano-familia h2 {
+        font-size: 24px;
+    }
+
+    .twente-mes,
+    .quatro-mes,
+    .quatro-cinto-mes {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+        position: static;
+    }
+
+    .twente-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 70%;
+        max-width: 220px;
+        height: 45px;
+    }
+}
+
+/* ===============================
+   RESPONSIVIDADE - PAGINA PLANOS
+   =============================== */
+
+/* BASE (estrutura limpa para todos tamanhos) */
+.planos-robo {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 60px 20px;
+}
+
+.criancas-pequenas,
+.criancas-grande,
+.plano-familia {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 320px;
+    min-height: 380px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* botão sempre centralizado e alinhado */
+.vinte-mes,
+.quatro-mes,
+.quatro-cinto-mes {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.vinte-mes button,
+.quatro-mes button,
+.quatro-cinto-mes button {
+    width: 70%;
+    max-width: 220px;
+    height: 45px;
+    font-size: 16px;
+}
+
+/* ===============================
+   TABLET
+   =============================== */
+@media (max-width: 1024px) {
+
+    .planos-robo {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        width: 45%;
+        min-height: 360px;
+    }
+
+    .video-play {
+        flex-direction: column;
+
+    }
+
+    .video1 {
+        display: flex;
+        justify-content: center;
+
+    }
+}
+
+/* ===============================
+   CELULAR
+   =============================== */
+@media (max-width: 768px) {
+
+    .planos-robo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        width: 100%;
+        max-width: 350px;
+        min-height: auto;
+    }
+
+    .vinte-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 80%;
+    }
+
+    .video-play {
+        flex-direction: column;
+
+    }
+
+    .video1 {
+        display: flex;
+        justify-content: center;
+
+    }
+}
+
+/* ===============================
+   CELULAR PEQUENO
+   =============================== */
+@media (max-width: 480px) {
+
+    .criancas-pequenas,
+    .criancas-grande,
+    .plano-familia {
+        padding: 25px 15px;
+    }
+
+    .vinte-mes button,
+    .quatro-mes button,
+    .quatro-cinto-mes button {
+        width: 90%;
+        height: 42px;
+        font-size: 14px;
+    }
+
+    .video-play {
+        flex-direction: column;
+
+    }
+
+    .video1 {
+        display: flex;
+        justify-content: center;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+    .card {
+        max-width: 340px;
+        padding: 30px 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+/* Celulares médios */
+@media (max-width: 480px) {
+    .card {
+        max-width: 100%;
+        padding: 25px 20px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .input-login input {
+        padding: 10px;
+        font-size: 14px;
+
+    }
+
+    .submit-button {
+        padding: 10px;
+        font-size: 14px;
+        font-size: 12px;
+
+
+    }
+
+    .login-social button {
+        padding: 10px;
+        font-size: 14px;
+
+    }
+
+}

@@ -1,0 +1,73 @@
+.final {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 40px;
+    flex-wrap: wrap;
+}
+
+.academy {
+    flex: 1 1 250px;
+    font-size: 20px;
+    margin-left: 20px;
+
+}
+
+.academy h2 {
+    font-family: "Delius", cursive;
+    margin: 20px 0;
+}
+
+.academy p {
+    margin-bottom: 20px;
+
+}
+
+.informacoes {
+    flex: 1 1 200px;
+    font-size: 20px;
+    font-family: "Delius", cursive;
+}
+
+.informacoes h2 {
+    margin: 20px 0;
+
+
+}
+
+.informacoes a {
+    color: #000000;
+    line-height: 28px;
+    text-decoration: none;
+    border-bottom: 3px solid black;
+}
+
+
+.programas {
+
+    flex: 1 1 200px;
+    font-size: 20px;
+    font-family: "Delius", cursive;
+
+}
+
+.programas a {
+    border-bottom: 3px solid black;
+}
+
+.programas h2 {
+    margin: 20px 0;
+
+}
+
+.programas a {
+    color: #000000;
+    line-height: 28px;
+    text-decoration: none;
+}
+
+.programas p {
+    line-height: 28px;
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha seu plano</title>
+
+    <link rel="stylesheet" href="css/reveal.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+
+</head>
+
+<body class="sobre">
+    <div class="menu-wrapper">
+        <div class="menu">
+            <div class="menu-p">
+                <a href="sobre.html">Sobre</a>
+                <a class="borda-p" href="programas.html" style="border: none;">Programas</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div class="titulo">
+                <h1>Robotics Education</h1>
+            </div>
+            <div class="social">
+                <a href="login.html">Entrar</a>
+                <a href="http://facebook.com/squarespace"><img style="width: 30px;" src="img/fpreto.png" alt=""></a>
+                <a href="https://www.instagram.com/kauan5747?igsh=MWtxZmRpeWFmbTJ2aA%3D%3D&utm_source=qr"><img
+                        style="width: 30px;" src="img/instap.png" alt=""></a>
+            </div>
+        </div>
+    </div>
+    <main class=" main-plano">
+        <p class="reveal">Que comece a aventura de aprendizado!</p>
+    </main>
+    <div class="config-plano">
+        <section class="planos-robo">
+            <!-- html do modal comece -->
+            <div class="modal-overlay" id="modalCadastro">
+                <div class="modal-cadastro">
+                    <button class="fechar-modal">×</button>
+
+                    <h2 id="modalTitulo"></h2>
+                    <p id="planoSelecionado"></p>
+
+                    <form id="formCadastro">
+                        <input type="hidden" id="planoValor">
+
+                        <label>Nome completo</label>
+                        <input type="text" placeholder="Digite seu nome completo" required>
+
+                        <label>E-mail</label>
+                        <input type="email" placeholder="Digite seu email" required>
+
+                        <label>Senha</label>
+                        <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+                        <label>Confirmar senha</label>
+                        <input type="password" id="confirmarSenha" placeholder="Comfirme sua senha" required>
+
+                        <span class="mensagem-erro" id="msgErro"></span>
+
+                        <button type="submit" class="btn-cadastrar">
+                            Criar conta
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+            <!-- fim do modal -->
+            <div class=" card reveal from-left criancas-pequenas planos">
+                <h2 class="reveal ">Clube das Crianças Pequenas</h2>
+                <p><span class=" reveal yellow-destaque">De 5 a 9 anos</span></p>
+
+                <p>Nosso programa para crianças pequenas está repleto de atividades práticas e sugestões educativas
+                    que podem ser realizadas em conjunto.</p>
+                <div class="vinte-mes">
+                    <button type="button" class="btn-plano" data-plano="20"
+                        data-titulo="junte-se ao club criancas pequenas ">
+                        R$ 20/mês
+                    </button>
+                </div>
+
+            </div>
+            <div class=" card reveal from-left criancas-grande planos">
+                <h2>Clube das Crianças grandes</h2>
+                <p> <span class="yellow-destaque2">De 10 a 15 anos </span></p>
+                <p>Nosso programa para crianças maiores incorpora oportunidades de aprendizado mais avançadas sem
+                    sacrificar a diversão.</p>
+                <div class="quatro-mes">
+                    <button type="button" class="btn-plano" data-plano="40"
+                        data-titulo="Junte-se ao club criancas grandes">
+                        R$ 40/mes
+                    </button>
+                </div>
+            </div>
+            <div class=" card reveal from-left  plano-familia planos">
+                <h2>Clube da Família</h2>
+                <p><span class=" reveal yellow-destaque3">Idades de 5 a 15 anos</span></p>
+                <p>Se você tem filhos que se enquadram em ambas as faixas etárias, esta oferta especial combinada
+                    lhe dará acesso aos dois currículos com 25% de desconto.</p>
+                <div class="quatro-cinto-mes">
+                    <button type="button" class="btn-plano" data-plano="55" data-titulo="Plano familia">
+                        R$ 55/mês
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class=" reveal intro-video">
+        <h3>Introducao robotics education</h3>
+    </div>
+    <section class="video-play">
+        <div class="card reveal from-left video1">
+            <video src="img/video.mp4" controls poster="img/tresc.png"></video>
+        </div>
+        <div class=" reveal paragrafo-video">
+            <p>Você já imaginou seu filho deixando de ser apenas um usuário de tecnologia para se tornar um criador
+                de tecnologias? No curso Robotics Education, nós transformamos a curiosidade natural das crianças em
+                habilidades reais para o século XXI!<br>
+                Nosso curso é uma jornada prática onde a lógica, a criatividade e a engenharia se encontram. De
+                forma
+                lúdica e dinâmica, alunos de 5 a 15 anos aprendem a construir e programar seus próprios robôs,
+                resolvendo desafios que estimulam o pensamento crítico e o trabalho em equipe.</p>
+        </div>
+
+    </section>
+    <footer class="  reveal  final">
+        <div class="academy">
+            <h2>Robotics Education</h2>
+            <p>123 Rua Exemplo<br>Sao Paulo, SP 12345-000</p>
+        </div>
+        <div class=" reveal informacoes">
+            <h2>informacoes</h2>
+            <a
+                href="https://wa.me/5511971302891?text=ola%2C%20vim%20atraves%20do%20seu%20projeto%20Robotics%20Education.">Contato</a><br>
+            <a href="sobre.html">Sobre</a><br>
+            <a href="https://www.instagram.com/kauan5747?igsh=MWtxZmRpeWFmbTJ2aA%3D%3D&utm_source=qr">Instagram</a><br>
+        </div>
+        <div class="reveal programas">
+            <h2>programas</h2>
+            <a href="plano.html">Little Kids</a>(de 5a9 anos)<br>
+            <a href="plano.html">Big Kids</a>(de 10a15 anos)<br>
+            <p>Todas as atividades exigem a supervisao de um adulto</p>
+        </div>
+    </footer>
+    <script src="js/reveal.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/modal.js"></script>
+</body>
+
+</html>

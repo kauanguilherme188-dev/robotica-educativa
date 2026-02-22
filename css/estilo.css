@@ -1,0 +1,1557 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Delius", cursive;
+
+}
+
+html,
+body {
+    overflow-x: hidden;
+    scroll-behavior: auto !important;
+    /* auto é mais rápido */
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+
+/* ===================================
+   OTIMIZAÇÃO DE PERFORMANCE
+   Adicione no INÍCIO do seu estilo.css
+   =================================== */
+
+/* Remove scroll-behavior smooth que trava */
+
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body.saindo {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+/* Otimiza imagens */
+img {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}
+
+/* ===================================
+   MENU OTIMIZADO
+   =================================== */
+
+nav {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}
+
+.menu {
+    transform: translateZ(0);
+}
+
+/* Animação de saída rápida */
+
+/* Desabilita animações em dispositivos que preferem menos movimento */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* fim */
+.principal .fundo {
+    background-image: url(../img/fundop.png);
+}
+
+.fundo {
+    position: relative;
+    /* background-image: url(hero-robotica.jpg.png); */
+    width: 100%;
+    min-height: 100vh;
+
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll;
+
+}
+
+.conteudo {
+    display: block;
+    margin: 100px 20px;
+    /* margin: 200px 100px; */
+    justify-content: center;
+}
+
+.ctd {
+    /* border: 1px solid red; */
+    text-align: center;
+    font-size: 50px;
+    color: #fff;
+    font-family: "Delius", cursive;
+
+}
+
+.valor {
+    /* border: 1px solid beige; */
+    position: relative;
+    bottom: -40px;
+    margin: 300px 30px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    font-family: "Delius", cursive;
+}
+
+/* config botao a link principal */
+.btn {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    padding-bottom: 100px;
+}
+
+.btn a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #fff;
+
+    width: 400px;
+    height: 100px;
+
+    background: rgb(201, 76, 60);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(201, 76, 60, 0.35);
+
+}
+
+.btn a:hover {
+    opacity: 0.8;
+}
+
+.container {
+    display: flex;
+    margin: 0 30px;
+}
+
+.semanais {
+    flex: 33%;
+    height: 400px;
+    /* margin: 0 30px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.semanais h2 {
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+    margin: 20px 40px;
+    font-family: "Delius", cursive;
+}
+
+.semanais p {
+    font-size: 20px;
+
+}
+
+.material {
+    flex: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.material h2 {
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+    margin: 20px 40px;
+
+}
+
+.material p {
+    font-size: 20px;
+
+}
+
+/*icones de imagens preta*/
+.semanais img,
+.material img,
+.faixas img {
+    text-align: center;
+}
+
+
+.faixas {
+    flex: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.faixas h2 {
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+    margin: 20px 40px;
+    font-family: "Delius", cursive;
+}
+
+.faixas p {
+    font-size: 20px;
+}
+
+.btn2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn2 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #fff;
+
+    width: 400px;
+    height: 100px;
+    margin: 20px 0;
+    background: #000000;
+    border: none;
+    margin-bottom: 20px;
+    border-radius: 1px solid #fff;
+}
+
+.btn2 a:hover {
+    opacity: 0.8;
+}
+
+.parte2 {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+
+
+    /* margin: 0 auto; */
+    display: flex;
+    align-items: center;
+    background: #F5F5F5;
+}
+
+.img img {
+    margin-left: 200px;
+    max-width: 90%;
+}
+
+
+.confianca {
+    /* position: absolute; */
+    position: static;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 40px;
+    /* transform: translateY(-30%); */
+    max-width: 1000px;
+    height: 600px;
+    margin: 40px;
+    margin-right: 400px;
+    background: #fff;
+    z-index: 1;
+    /* margin-top: 50px; */
+
+}
+
+.confianca h2 {
+    margin-bottom: 40px;
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+
+}
+
+.confianca p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.destaque {
+    border-bottom: 8px solid #f1c40f;
+    display: inline-block;
+    line-height: 0.8;
+}
+
+
+
+.parte3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 200px;
+    background: #F5F5F5;
+
+
+}
+
+.img-3 img {
+    width: 100%;
+    max-width: 900px;
+    height: 700px;
+}
+
+.atividades {
+    background-color: #fff;
+    width: 900px;
+    height: 600px;
+    padding: 40px;
+    z-index: 2;
+    /* O SEGREDO: Margem negativa na direita faz ela "entrar" na imagem */
+    margin-right: -90px;
+
+    /* Centralização interna do texto */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.destaque2 {
+    border-bottom: 8px solid #f1c40f;
+    display: inline-block;
+    line-height: 0.8;
+}
+
+
+.atividades h2 {
+    margin-bottom: 40px;
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+
+}
+
+.atividades p {
+    font-size: 20px;
+}
+
+.foguete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    background: #F5F5F5;
+
+}
+
+.foguete img {
+    height: 200px;
+}
+
+.parte4 {
+    width: 100%;
+    height: 80vh;
+
+    background-image: url(../img/danca.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-size: cover;
+    background-position: center center;
+    opacity: 0.9;
+}
+
+.desemvolvimento {
+    color: #fff;
+    font-size: 40px;
+    padding: 90px 20px;
+    font-family: "Delius", cursive;
+}
+
+.btn-3 {
+    width: 20%;
+
+}
+
+.btn-3 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #fff;
+
+    width: 400px;
+    height: 100px;
+    margin: 20px 0;
+    background: #000000;
+    border: none;
+    margin-bottom: 20px;
+    border-radius: 1px solid #fff;
+}
+
+.btn-3 a:hover {
+    opacity: 0.7;
+}
+
+
+/* pagina de login*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+/* parte quem somos nos pagina sobre  */
+
+.s-contai {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+}
+
+.t-sobre {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-family: "Delius", cursive
+}
+
+.p-sobre {
+    font-size: 23px;
+    max-width: 800px;
+    padding: 20px;
+    text-align: center;
+    font-family: "Delius", cursive
+}
+
+.sec-sobre {
+    display: flex;
+    height: 800px;
+    background: #F5F5F5;
+}
+
+.meu-p-section {
+    flex: 60%;
+    font-size: 30px;
+    padding: 60px;
+    font-family: "Delius", cursive;
+    display: flex;
+    align-items: flex-end;
+
+}
+
+.meu-p-section h2 {
+    margin: 70px 40px;
+}
+
+.meu-p-section img {
+    margin-left: 50px;
+    padding-bottom: 450px;
+    width: 300px;
+}
+
+.sec-img {
+    flex: 40%;
+
+}
+
+.sec-img img {
+    align-items: center;
+}
+
+.sec-img img {
+    width: 80%;
+    height: auto;
+    align-items: center;
+    margin: 200px 50px;
+}
+
+.borda {
+    border-bottom: 8px solid #f1c40f;
+    display: inline-block;
+    line-height: 0.8;
+}
+
+/*PARTE 3 DO SOBRE NOS*/
+
+.ed-criativa {
+    display: flex;
+    background: #F5F5F5;
+    width: 100%;
+    height: 900px;
+}
+
+.ed-imagem {
+    width: 55%;
+}
+
+.ed-imagem img {
+    width: 800px;
+    height: 700px;
+    position: relative;
+    top: 20px;
+    left: 220px;
+}
+
+
+.ed-paragrafo {
+    /* border: 1px solid black; */
+    width: 700px;
+    height: 400px;
+    position: relative;
+    top: 150px;
+    right: 300px;
+
+}
+
+.ed-paragrafo h2 {
+    padding-top: 20px;
+    font-size: 50px;
+    width: 700px;
+    height: 400px;
+    background: #F5F5F5;
+    font-family: "Delius", cursive;
+
+}
+
+.ed-paragrafo p {
+    color: #000;
+    position: relative;
+    font-size: 20px;
+    font-weight: bold;
+    bottom: 90px;
+    left: 30px;
+    font-family: "Delius", cursive;
+}
+
+/*  parte final da pagina sobre "AVENTURA"  */
+
+.aventura-parte {
+    /* posicao imagem e altura da section*/
+    height: 800px;
+    width: 100%;
+    position: relative;
+    background: #F5F5F5;
+    background-image: url(../img/aprendendo.jpg);
+    /* Substitua pelo caminho da sua imagem */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll;
+    /* opacity: 0.7; */
+}
+
+.aventura-hdois {
+    font-family: "Delius", cursive;
+    font-size: 60px;
+    color: #fff;
+    /* border: 1px solid black; */
+    text-align: center;
+    position: relative;
+    top: 200px;
+}
+
+
+.aventura-btn {
+    /*div do botao*/
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    position: relative;
+    top: 400px;
+}
+
+.aventura-btn a {
+    /*confihguracaoes do botao, tamanho e altura*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 100px;
+    background: rgb(201, 76, 60);
+
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(201, 76, 60, 0.35);
+}
+
+.aventura-btn a:hover {
+    /*botao quando passar o mouse*/
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.footer-sobre {
+    /* footer da pagina sobre e da pagina programas estao no mesmo css*/
+    width: 100%;
+    height: auto;
+    display: flex;
+    height: 350px;
+    position: relative;
+    top: 90px;
+}
+
+.sobre-exemplos {
+    /* parte do endereco exemplo */
+    flex: 30%;
+
+    font-size: 20px;
+    margin-left: 90px;
+}
+
+.sobre-exemplos h2 {
+    /* config do h2 */
+    font-family: "Delius", cursive;
+    margin: 30px 0;
+}
+
+.sobre-exemplos p {
+    /* config do paragrafo */
+    font-family: "Delius", cursive;
+    margin: 30px 0;
+
+}
+
+.sobre-contatos {
+    /* parte contato */
+    flex: 10%;
+    font-size: 20px;
+}
+
+.sobre-contatos h2 {
+    /* config h2 contato */
+    font-family: "Delius", cursive;
+    margin: 30px 0;
+}
+
+.sobre-contatos a {
+    color: #000000;
+    font-family: "Delius", cursive;
+    line-height: 25px;
+    position: relative;
+    top: 20px;
+}
+
+.sobre-idades {
+    /* parte das idades e programas */
+    flex: 10%;
+    font-size: 20px;
+}
+
+.sobre-idades h2 {
+    margin: 30px 0;
+    font-family: "Delius", cursive;
+}
+
+.sobre-idades a {
+    color: #000000;
+    line-height: 32px;
+    font-family: "Delius", cursive;
+}
+
+.sobre-idades p {
+    line-height: 32px;
+    font-family: "Delius", cursive;
+}
+
+/* pagina programas  */
+.borda-p {
+    border-bottom: 4px solid rgb(201, 76, 60);
+}
+
+/* parte principal da pagina programas (h2 e p) */
+.main-programas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+
+    font-family: "Delius", cursive;
+}
+
+.h1-dos-programas h1 {
+    font-size: 70px;
+    font-weight: bold;
+    margin: 40px;
+
+}
+
+.paragrafo-programas p {
+    font-family: "Delius", cursive;
+    font-size: 20px;
+    color: #000000;
+    text-align: center;
+}
+
+.imgs-link {
+    /* config toda div das imagens 1e2 parte porgramas */
+    display: flex;
+    height: 800px;
+    position: relative;
+}
+
+/* efeito do texto litle kids */
+
+.imagem-link-primeira:hover .texto-img {
+    visibility: hidden;
+    transition: 0.2s;
+}
+
+.imagem-link-primeira {
+    flex: 30%;
+    margin: 40px;
+    height: 700px;
+}
+
+.imagem-link-primeira img {
+    width: 100%;
+    height: 700px;
+    opacity: 0.6;
+}
+
+/* efeito da imagem1 */
+
+.imagem-link-primeira img:hover {
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+.imagem-link-primeira p {
+    position: absolute;
+    bottom: 100px;
+    left: 70px;
+
+
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.imagem-link-segunda {
+    flex: 30%;
+    height: 700px;
+    margin: 40px;
+
+}
+
+/* config da segunda imagem */
+
+.imagem-link-segunda img {
+    width: 100%;
+    height: 700px;
+    opacity: 0.5;
+}
+
+.imagem-link-segunda img:hover {
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+.imagem-link-segunda p {
+    position: absolute;
+    bottom: 100px;
+    right: 700px;
+
+    font-size: 70px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* efeito do segundo paragrafo da imagem 2 */
+
+.imagem-link-segunda:hover .texto-big {
+    visibility: hidden;
+    transition: 0.2s;
+}
+
+/* section planos parte h2 */
+.roboc-ofertas {
+    width: 100%;
+
+    height: 100px;
+    text-align: center;
+
+    /* background: #F5F5F5; */
+}
+
+.parte-do-time {
+    font-size: 25px;
+    margin: 40px;
+    font-family: "Delius", cursive;
+}
+
+/* section parte dos planos */
+/* config parte criancas pequenas paragrafos titulos e btn */
+.planos-robo {
+    display: flex;
+    height: 400px;
+    font-family: "Delius", cursive;
+    background: #fff;
+
+
+}
+
+
+.paragrafo-oferta {
+    /* config paragrafo oferta especial */
+    font-weight: bold;
+    font-size: 20px;
+    font-family: "Delius", cursive;
+    margin: 5px;
+    /* background: #F5F5F5; */
+
+    transform: translateY(30px);
+
+}
+
+.paragrafo-oferta:hover {
+    transition: 0.4s;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.criancas-pequenas .planos {
+    display: flex;
+    /* ativa o flexbox */
+    flex-direction: column;
+    /* empilha título, parágrafo e botão */
+    justify-content: space-between;
+    /* empurra botão para o final do card */
+    height: 100%;
+    /* garante altura total do card */
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 8px 8px 20px rgba(100, 100, 100, 0.3);
+}
+
+.criancas-pequenas:hover {
+    box-shadow: 8px 8px 20px 20px rgba(80, 80, 80, 1);
+}
+
+.criancas-pequenas h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.criancas-pequenas p {
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.vinte-mes {
+
+    display: flex;
+    justify-content: center;
+
+    position: relative;
+    top: 60px;
+}
+
+.vinte-mes button {
+    /* config botao hover */
+    background: #000;
+    color: #fff;
+    width: 40%;
+    height: 50px;
+
+    cursor: pointer;
+}
+
+.vinte-mes button:hover {
+    height: 60px;
+    opacity: 0.5;
+}
+
+.yellow-destaque,
+.yellow-destaque2,
+.yellow-destaque3 {
+    border-bottom: 5px solid #f1c40f;
+    display: inline-block;
+    /* mantém só no tamanho do texto */
+    width: auto;
+    /* evita esticar */
+    line-height: 1.2;
+}
+
+/* parte config crianca grande */
+.criancas-grande .planos {
+    display: flex;
+    /* ativa o flexbox */
+    flex-direction: column;
+    /* empilha título, parágrafo e botão */
+    justify-content: space-between;
+    /* empurra botão para o final do card */
+    height: 100%;
+    /* garante altura total do card */
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 8px 8px 20px rgba(100, 100, 100, 0.3);
+}
+
+.criancas-grande:hover {
+    box-shadow: 8px 8px 20px 20px rgba(80, 80, 80, 1);
+}
+
+.criancas-grande h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.criancas-grande p {
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.quatro-mes {
+    display: flex;
+    justify-content: center;
+
+    position: relative;
+    top: 73px;
+}
+
+.criancas-grande button {
+    background: #000;
+    color: #fff;
+    width: 40%;
+    height: 50px;
+
+    cursor: pointer;
+}
+
+.criancas-grande button:hover {
+    height: 60px;
+    opacity: 0.5;
+}
+
+/* parte clube familia */
+
+.plano-familia .plano {
+
+    display: flex;
+    /* ativa o flexbox */
+    flex-direction: column;
+    /* empilha título, parágrafo e botão */
+    justify-content: space-between;
+    /* empurra botão para o final do card */
+    height: 100%;
+    /* garante altura total do card */
+    padding: 20px;
+    /* box-sizing: border-box; */
+    box-shadow: 8px 8px 20px rgba(100, 100, 100, 0.3);
+}
+
+.plano-familia:hover {
+    box-shadow: 8px 8px 20px 20px rgba(80, 80, 80, 1);
+}
+
+.plano-familia h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.plano-familia p {
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.quatro-cinto-mes {
+    display: flex;
+    justify-content: center;
+
+    position: relative;
+    top: 50px;
+}
+
+.plano-familia button {
+    background: #000;
+    color: #fff;
+    width: 40%;
+    height: 50px;
+
+    cursor: pointer;
+}
+
+.plano-familia button:hover {
+    height: 60px;
+    opacity: 0.5;
+}
+
+/* parte section pagina planos  */
+.s-hoje {
+    margin-top: 50px;
+    min-height: 800px;
+    width: 100%;
+    position: relative;
+    background: #F5F5F5;
+    background-image: url(../img/azul.png);
+    /* Substitua pelo caminho da sua imagem */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll;
+    /* opacity: 0.7; */
+}
+
+.comece-hoje {
+    font-family: "Delius", cursive;
+    font-size: 60px;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    top: 200px;
+}
+
+.agora-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px
+}
+
+.agora-btn a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 10px;
+
+    width: 400px;
+    height: 100px;
+    background: #000;
+}
+
+.agora-btn a:hover {
+    transition: 0.4s;
+    opacity: 0.8;
+}
+
+/* parte blog */
+
+.m-bemvindo {
+    display: flex;
+    height: 40vh;
+    margin: 20px;
+
+    font-family: "Delius", cursive;
+}
+
+.m-bemvindo {
+    display: flex;
+    height: 40vh;
+    margin: 20px;
+
+    font-family: "Delius", cursive;
+}
+
+.seja-bem-vindo {
+    flex: 50%;
+    position: relative;
+    left: 5%;
+    margin-top: 5%;
+}
+
+.seja-bem-vindo p {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.seja-bem-vindo h2 {
+    margin-top: 40px;
+    font-size: 50px;
+}
+
+.spacial {
+    flex: 50%;
+}
+
+.spacial img {
+    width: 150px;
+    position: relative;
+    top: 20%;
+    left: 50%;
+}
+
+/* parte section blog */
+
+.criatividade {
+    display: flex;
+    width: 100%;
+    height: 700px;
+    font-family: "Delius", cursive;
+}
+
+
+.img-pri-criatividade img {
+    height: 700px;
+    width: 1000px;
+    margin: 20px;
+}
+
+
+
+.paragrafo-criativo p {
+    font-size: 20px;
+    margin: 50px;
+}
+
+/* parte dois imagens blog */
+.imaginacao-exe {
+    height: 100px;
+    text-align: center;
+    margin-top: 70px;
+    font-family: "Delius", cursive;
+    font-size: 30px;
+}
+
+/* parte das imagens sec dois */
+.section-laranja-img {
+    display: flex;
+    width: 100%;
+    height: auto;
+    margin: 20px;
+
+
+}
+
+.laranjas {
+    width: 100%;
+    margin: 10px;
+    display: flex;
+}
+
+.laranjas img {
+    width: auto;
+    height: auto;
+    /* margin-left: auto;
+    margin-top: 200px; */
+
+
+}
+
+.tres-criancas {
+    width: 100%;
+    margin: 10px;
+}
+
+.tres-criancas img {
+    width: auto;
+    height: auto;
+    margin-left: auto;
+}
+
+.paragrafo-robo {
+    display: inline;
+}
+
+.paragrafo-blog {
+
+    width: 70%;
+    justify-content: center;
+    margin: auto;
+
+
+}
+
+.paragrafo-blog p {
+    margin: 10px;
+    font-family: "Delius", cursive;
+    font-size: 20px;
+
+
+}
+
+/* img articule */
+.article-img {
+    display: flex;
+    width: 100%;
+    height: 600px;
+    margin: 60px;
+    justify-content: center;
+
+}
+
+.patio-img {
+    flex: 50%;
+    margin: 20px;
+}
+
+.patio-img img {
+    width: 100%;
+    height: 100%;
+
+
+}
+
+.sala-img {
+    flex: 50%;
+    margin: 20px;
+}
+
+.sala-img img {
+    width: 300px;
+    width: 100%;
+    height: 100%
+}
+
+/* parte das ferramentas blog */
+
+.ferramenta-titulo {
+    width: 100%;
+    height: 70px;
+
+    text-align: center;
+}
+
+
+
+.ferramentas-sect {
+    display: flex;
+
+    width: 100%;
+    height: auto;
+
+    margin: 2%;
+    font-family: "Delius", cursive;
+
+}
+
+.ferramentas-sect h2 {
+    text-align: center;
+    margin: 10px;
+
+}
+
+.ferramentas-sect p {
+    font-size: 18px;
+}
+
+.sala-pc-robo {
+    flex: 32%;
+    margin: 10px;
+
+}
+
+.sala-pc-robo img {
+    margin: 20px;
+}
+
+.sen-tel-impr {
+    flex: 32%;
+    margin: 10px;
+}
+
+.tela-painel {
+    flex: 32%;
+    margin: 10px;
+}
+
+/* pagina  planos  */
+
+
+.main-plano {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    /* height: 800px; */
+    margin: 10px;
+
+    background-image: url(../img/montagem.jpg);
+    /* Substitua pelo caminho da sua imagem */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll;
+    /* opacity: 0.7; */
+
+}
+
+.main-plano p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    font-size: 40px;
+    color: #Fff;
+    font-weight: bold;
+
+    font-family: "Delius", cursive;
+}
+
+.planos {
+    display: flex;
+    flex-direction: column;
+    /* height: 100%; */
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 8px 8px 20px rgba(100, 100, 100, 0.3);
+}
+
+/* texto */
+.planos h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.planos p {
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+/* área do botão */
+.planos .botao {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+}
+
+/* botão */
+.planos button {
+    background: #000;
+    color: #fff;
+    width: 40%;
+    /* height: 50px; */
+    cursor: pointer;
+}
+
+.planos button:hover {
+    height: 60px;
+    opacity: 0.5;
+}
+
+.config-plano {
+    margin: 50px;
+}
+
+/* parte do video */
+.video-play {
+    display: flex;
+    margin: 20px;
+}
+
+.video1 {
+    flex: 30%;
+}
+
+.video1 video {
+    width: 500px;
+    height: 300px;
+    margin: 20px;
+}
+
+.paragrafo-video {
+    flex: 70%;
+}
+
+.paragrafo-video p {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 120px;
+}
+
+.intro-video h3 {
+    text-align: center;
+    font-size: 30px;
+    font-family: "Delius", cursive;
+}
+
+.body-login {
+    background: url("../img/sala.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-form {
+    width: 600px;
+    height: 450px;
+    background: transparent;
+    border: 2px solid #515151;
+    backdrop-filter: blur(20px);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.container-form h1 {
+    font-size: 36px;
+    color: #fff;
+    text-align: center;
+}
+
+.input-login {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    /* margin: 30px 0; */
+}
+
+.input-login input {
+    width: 100%;
+    height: 50%;
+    margin-top: 20px;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-login input::placeholder {
+    color: #Fff;
+}
+
+.input-login img {
+    position: absolute;
+    right: 15px;
+    top: 60%;
+    color: #fff;
+}
+
+.input-login a {
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    top: 10px;
+}
+
+.input-login a:hover {
+    text-decoration: underline;
+}
+
+.subimit-button {
+    position: relative;
+    top: 20px;
+    width: 100%;
+    height: 50px;
+    background: #5100b5;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    outline: none;
+    font-size: 16px;
+    margin-top: 50px;
+    transition: transform 0.2s ease;
+}
+
+.subimit-button:hover {
+    background-color: #6b1ccb;
+}
+
+.subimit-button:active {
+    transform: translateY(10px);
+}
+
+.register-link p {
+    position: relative;
+    top: 50px;
+    color: #Fff;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.register-link {
+    text-align: center;
+}
+
+.register-link a {
+    color: #Fff;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+
+}
+
+#googleLogin {
+    display: flex;
+    /* Alinha ícone e texto lado a lado */
+    align-items: center;
+    /* Centraliza verticalmente */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    background-color: #fff;
+    /* Fundo branco */
+    border-radius: 25px;
+    /* Formato de pílula */
+    border: none;
+    width: 100%;
+    /* Ocupa a largura do container */
+    max-width: 280px;
+    /* Define um limite elegante para o botão */
+    margin: 80px auto 0;
+    /* Centraliza o botão e dá o espaçamento superior */
+    padding: 10px 15px;
+    /* Espaço interno para não encostar nas bordas */
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#googlelogin button {
+    line-height: 2;
+}
+
+.img-login-social {
+    width: 20px;
+    /* Ajusta o tamanho da logo do Google */
+    height: 20px;
+    margin-right: 10px;
+}
+
+.texto-social span {
+    color: #000;
+    /* Texto preto para contrastar com fundo branco */
+    font-size: 15px;
+    font-weight: 500;
+    display: inline-block;
+
+}

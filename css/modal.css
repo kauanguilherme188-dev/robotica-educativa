@@ -1,0 +1,203 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    font-family: "Delius", cursive;
+}
+
+/* mensagem erro modal */
+.mensagem-erro {
+    display: none;
+    color: #d32f2f;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+input.erro {
+    border: 2px solid #d32f2f;
+}
+
+input.sucesso {
+    border: 2px solid #2e7d32;
+}
+
+
+/* Caixa do modal */
+.modal-cadastro {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+    animation: aparecer 0.3s ease;
+}
+
+.modal-cadastro h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.modal-cadastro p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Labels e inputs */
+.modal-cadastro label {
+    font-weight: 600;
+    margin-top: 15px;
+    display: block;
+}
+
+.modal-cadastro input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* modal ::placeholder config */
+.modal-cadastro input::placeholder {
+    color: #666;
+    font-size: 16px;
+    font-family: "Delius", cursive;
+
+}
+
+/* Botão cadastrar */
+.btn-cadastrar {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-cadastrar:hover {
+    background: #e68900;
+}
+
+/* Botão fechar */
+.fechar-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* Animação */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* fim model */
+
+/* modal pagina entrar */
+/* Overlay */
+.re-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: none;
+    z-index: 200;
+}
+
+/* Modal */
+.re-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.95);
+    width: 400px;
+    background: #0d0d0d;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 0 30px rgba(255, 140, 0, 0.6);
+    display: none;
+    z-index: 300;
+    transition: 0.3s ease;
+}
+
+/* Título */
+.re-titulo {
+    text-align: center;
+    color: #ff8c00;
+    margin-bottom: 4px;
+}
+
+.re-subtitulo {
+    text-align: center;
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.re-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.re-input {
+    padding: 11px;
+    border-radius: 7px;
+    border: none;
+    background: #1c1c1c;
+    color: #fff;
+}
+
+.re-input:focus {
+    outline: 2px solid #ff8c00;
+}
+
+/* Botão */
+.re-btn {
+    margin-top: 10px;
+    padding: 12px;
+    background: #ff8c00;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.re-btn:hover {
+    background: #ffa733;
+}
+
+/* Fechar */
+.re-fechar {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #ff8c00;
+}
+
+/* fim mmodal */
